@@ -14,5 +14,10 @@ We evaluated the fabricated rotor in the wind tunnel across four steady wind spe
 I was present for the designing and testing of the blade. Final design decisions were made as a group. Most of my time was spent in documentation and analysis of the results. 
 
 Figures
-Figure 1 – CAD Model: ![CAD]({{ "/assets/images/BladeCAD.png" | relative_url }}){: .inline-image-l}
-Figure 2 – Power Curves: ![powercurves]({{ "/assets/images/powercurves.png" | relative_url }}){: .inline-image-l}
+**Figure 1 – CAD Model:**
+
+![CAD]({{ "/assets/images/BladeCAD.png" | relative_url }}){: .block-image}
+
+**Figure 2 – Power Curves:**
+
+![powercurves]({{ "/assets/images/powercurves.png" | relative_url }}){: .block-image}
